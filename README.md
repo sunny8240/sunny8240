@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  Pune, Maharashtra, India
+  Lonavala, Pune, Maharashtra, India
 </p>
 
 ---
