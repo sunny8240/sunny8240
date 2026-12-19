@@ -6,11 +6,13 @@
   <a href="https://leetcode.com/u/sunny8240/"><b>LeetCode</b></a>
 </p>
 
-I'm **Sunny**, a final-year computer science student in Lonavala, Pune, India. At **Darshan Productions**, I work on DriveOnyx, a vehicle rental platform. I build React Native screens, connect them to Express APIs, and work on separate booking flows for renters and vehicle owners.
+I'm **Sunny**, a final-year computer science student in Lonavala, Pune, India. During my internship at **Darshan Productions**, I built React Native screens for DriveOnyx, connected them to Express APIs, and developed separate booking flows for renters and vehicle owners.
 
 ## Featured project
 
 ### Nemo AI · Personal finance companion
+
+**[Download Nemo AI for Android (APK)](https://drive.google.com/file/d/1TsP1DiyBuY6a52mHIiwo_3BUbYvgaBvw/view?usp=sharing)** · Google Drive
 
 I built Nemo AI to make tracking expenses easier on a phone. Users can speak during onboarding, import a PDF bank statement, or enter transactions by hand. They can then set budgets, track savings goals, and estimate how a purchase would affect their finances.
 
@@ -32,15 +34,17 @@ I built Nemo AI to make tracking expenses easier on a phone. Users can speak dur
 | [CREST](https://github.com/sunny8240/CREST) | A cybersecurity community site for events, registration, and learning resources. |
 | [Developer Portfolio](https://github.com/sunny8240/sunny-portfolio) | My responsive [portfolio site](https://www.sunnysharma.dev) with project details and work experience. |
 
-## Technical stack
+## Technical skills
 
-<img width="100%" src="./skills.svg" alt="Languages — TypeScript JavaScript Python C. Web &amp; mobile — React Next.js React Native Expo Vite Tailwind. Backend &amp; data — Node.js Express FastAPI MongoDB Redis Supabase. AI &amp; services — Gemini scikit-learn Stripe Cloudinary. Deployment — Docker Nginx AWS EC2 Render Vercel EAS Build" />
+<img width="100%" src="./skills.svg" alt="Languages — TypeScript · JavaScript · Python · C. Web &amp; mobile — React · Next.js · React Native · Expo · Tailwind CSS · Vite. Backend &amp; data — Node.js · Express · FastAPI · MongoDB · Redis · Supabase. Payment gateways — Razorpay · Stripe · Checkout flows · Webhooks. AI &amp; integrations — Gemini · scikit-learn · TF-IDF · Cloudinary. Cloud &amp; deployment — AWS EC2 · Docker · Nginx · Render · Vercel · EAS Build" />
+
+### What I’m practicing
+
+- **[Data structures and algorithms (DSA)](https://leetcode.com/u/sunny8240/)** — I solve problems in TypeScript using hash maps, stacks, two pointers, and sliding windows, then compare time and space complexity.
+- **System design** — My focus is high-level and low-level design, including API boundaries, database schemas, caching, and failure handling.
 
 ## Experience and education
 
-- **Darshan Productions** · MERN & React Native Developer Intern · September 2026 – Present
+- **Darshan Productions** · MERN & React Native Developer Intern · September 2026 – 11 December 2026
 - **Unified Mentor Pvt. Ltd.** · Full Stack Web Development Intern · January – April 2026
 - **Pimpri Chinchwad University, Pune** · B.Sc. Computer Science (Cyber Security) · 2024 – Present
-
-I'm currently practicing data structures and algorithms and studying how to design APIs that handle caching, access control, and failures.
-
