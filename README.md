@@ -4,7 +4,9 @@
 
 # Software Engineer & Full Stack Developer
 
-I'm **Sunny Sharma**, a final-year computer science student. I build websites and mobile apps with **TypeScript, React, React Native, and Node.js**. My work includes booking systems, payment integrations, and a personal finance app that turns voice input into editable entries.
+I'm **Sunny Sharma**, a final-year computer science student building web and mobile apps with **TypeScript, React, React Native, and Node.js**.
+
+I built **Nemo AI** to help people enter financial details by voice and review bank transactions. My full-stack projects also include a travel booking platform and a resume editor that compares resumes with job descriptions.
 
 [**Portfolio**](https://www.sunnysharma.dev) · [**Contact me on LinkedIn**](https://www.linkedin.com/in/sunny-sharma-4b75a6325/) · [HackerRank](https://www.hackerrank.com/profile/sunny0x) · [LeetCode](https://leetcode.com/u/sunny8240/)
 
