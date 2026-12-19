@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="240" viewBox="0 0 1080 240">
+<title>Sunny Sharma · @sunny8240</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#261f48"/><stop offset=".55" stop-color="#9d5473"/><stop offset="1" stop-color="#ffaf68"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#17162f"/><stop offset=".44" stop-color="#17162f" stop-opacity=".86"/><stop offset=".77" stop-color="#191a39" stop-opacity="0"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff5be"/><stop offset="1" stop-color="#ff9973"/></linearGradient>
+<clipPath id="edge"><rect width="1080" height="240" rx="20"/></clipPath>
+<style>
+@keyframes drift{50%{transform:translateX(-54px)}}
+@keyframes rise{50%{transform:translateY(-13px)}}
+@keyframes shine{50%{opacity:.3}}
+@media(prefers-reduced-motion:no-preference){
+.cloud{animation:drift 18s ease-in-out infinite}
+.sun{animation:rise 10s ease-in-out infinite}
+.star{animation:shine 4s ease-in-out infinite}}
+</style></defs>
+<g clip-path="url(#edge)">
+<rect width="1080" height="240" fill="url(#sky)"/>
+<g fill="#fff0cd" class="star"><circle cx="510" cy="8" r="0.6"/><circle cx="677" cy="21" r="1.02"/><circle cx="844" cy="60" r="1.44"/><circle cx="1011" cy="38" r="0.6"/><circle cx="611" cy="42" r="1.02"/><circle cx="778" cy="72" r="1.44"/><circle cx="945" cy="41" r="0.6"/><circle cx="545" cy="36" r="1.02"/><circle cx="712" cy="57" r="1.44"/><circle cx="879" cy="17" r="0.6"/><circle cx="1046" cy="90" r="1.02"/><circle cx="646" cy="15" r="1.44"/><circle cx="813" cy="53" r="0.6"/><circle cx="980" cy="30" r="1.02"/><circle cx="580" cy="33" r="1.44"/><circle cx="747" cy="62" r="0.6"/><circle cx="914" cy="30" r="1.02"/><circle cx="514" cy="24" r="1.44"/><circle cx="681" cy="44" r="0.6"/><circle cx="848" cy="90" r="1.02"/><circle cx="1015" cy="75" r="1.44"/><circle cx="615" cy="86" r="0.6"/><circle cx="782" cy="36" r="1.02"/><circle cx="949" cy="12" r="1.44"/><circle cx="549" cy="14" r="0.6"/><circle cx="716" cy="42" r="1.02"/><circle cx="883" cy="9" r="1.44"/><circle cx="1050" cy="89" r="0.6"/><circle cx="650" cy="21" r="1.02"/><circle cx="817" cy="66" r="1.44"/><circle cx="984" cy="50" r="0.6"/><circle cx="584" cy="60" r="1.02"/><circle cx="751" cy="9" r="1.44"/><circle cx="918" cy="71" r="0.6"/><circle cx="518" cy="72" r="1.02"/><circle cx="685" cy="12" r="1.44"/><circle cx="852" cy="65" r="0.6"/></g>
+<g class="sun" fill="#ffcd8c"><circle cx="839" cy="129" r="114" opacity=".08"/><circle cx="839" cy="129" r="89" opacity=".13"/><circle cx="839" cy="129" r="70" fill="url(#sun)"/></g>
+<path class="cloud" stroke="#ffe0c5" stroke-opacity=".57" stroke-linecap="round" stroke-width="3" d="M677 100h111m-89-7h53m153 24h118m-94 7h31m40-71h84"/>
+<path fill="#a05a73" d="M400 230 592 109 678 170 769 127 809 159 841 150 905 172 1039 95 1080 131V240H400Z"/>
+<path fill="#583b65" d="M400 240 580 124 668 158 718 129 780 178 868 215 1003 131 1031 148 1080 100V240Z"/>
+<path fill="#32294e" d="M300 240 540 178 612 123 678 182 715 166 811 218 947 181 1042 135 1080 156V240Z"/>
+<path fill="#17162f" d="M0 146 540 182 695 205 812 234 922 211 1080 163V240H0Z"/>
+<rect width="1080" height="240" fill="url(#shade)"/>
+<g font-family="DejaVu Sans,sans-serif"><text x="51" y="123" font-weight="bold" font-size="70" letter-spacing="-3" fill="#fff6e9">Sunny Sharma</text>
+<text x="56" y="177" font-family="monospace" font-size="25" letter-spacing="2" fill="#ffc39b">@sunny8240</text></g></g></svg>

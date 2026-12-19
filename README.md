@@ -1,74 +1,60 @@
 <a name="profile-top"></a>
 
-<img src="./profile.svg" width="100%" alt="Sunny Sharma — Software Engineer working across web, mobile and backend systems" />
+<img src="./horizon.svg" width="100%" alt="Sunny Sharma · @sunny8240" />
 
-<p align="center">
-  <a href="https://www.sunnysharma.dev"><b>Portfolio</b></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/sunny-sharma-4b75a6325/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
-  <a href="https://leetcode.com/u/sunny8240/"><b>LeetCode</b></a>
-</p>
+# Software Engineer & Full Stack Developer
 
-I'm **Sunny**, a final-year computer science student in Lonavala, Pune, India. I build web and mobile apps, from the first screen to the APIs behind it.
+I'm **Sunny Sharma**, a final-year computer science student. I build websites and mobile apps with **TypeScript, React, React Native, and Node.js**. My work includes booking systems, payment integrations, and a personal finance app that turns voice input into editable entries.
 
-[My first steps](#start) · [Skills](#tools) · [Nemo AI](#nemo) · [Projects](#projects) · [What’s next](#next)
+[**Portfolio**](https://www.sunnysharma.dev) · [**Contact me on LinkedIn**](https://www.linkedin.com/in/sunny-sharma-4b75a6325/) · [HackerRank](https://www.hackerrank.com/profile/sunny0x) · [LeetCode](https://leetcode.com/u/sunny8240/)
 
-<a name="start"></a>
+## Web and mobile app development services
 
-<img src="./step-1.svg" width="100%" alt="1 of 5 · My first steps" />
+- **Web development** — Responsive websites, dashboards, and full-stack applications with React and Next.js.
+- **Mobile app development** — Cross-platform Android and iOS apps with React Native and Expo.
+- **Backend development** — REST APIs, authentication, MongoDB databases, and payment gateway integrations with Razorpay and Stripe.
 
-**2024 – Present · Pimpri Chinchwad University, Pune**  
-I’m studying for a B.Sc. in Computer Science (Cyber Security).
+## Selected projects
 
-**January – April 2026 · Unified Mentor Pvt. Ltd.**  
-As a Full Stack Web Development Intern, I worked on both the frontend and backend of web applications.
+### Nemo AI · Personal finance app
 
-**September 2026 – 11 December 2026 · Darshan Productions**  
-As a MERN & React Native Developer Intern, I built React Native screens for DriveOnyx, connected them to Express APIs, and developed separate booking flows for renters and vehicle owners.
+I built Nemo AI so people can enter financial details by voice, review transactions from PDF bank statements, and track budgets and savings goals. Users can correct extracted values before saving them.
 
-<a name="tools"></a>
+The React Native app and Express API share TypeScript schemas and financial calculations. Supabase handles authentication, MongoDB stores workspace data, and Gemini processes voice input.
 
-<img src="./step-2.svg" width="100%" alt="2 of 5 · My toolkit" />
-
-<img width="100%" src="./skills.svg?v=9878385" alt="Languages — TypeScript · JavaScript · Python · C. Web &amp; mobile — React · Next.js · React Native · Expo · Tailwind CSS · Vite. Backend &amp; data — Node.js · Express · FastAPI · MongoDB · Redis · Supabase. Payment gateways — Razorpay · Stripe · Checkout flows · Webhooks. AI &amp; integrations — Gemini · scikit-learn · TF-IDF · Cloudinary. Cloud &amp; deployment — AWS EC2 · Docker · Nginx · Render · Vercel · EAS Build" />
-
-I use **React Native and Expo** for mobile apps, **Razorpay and Stripe** for payments, and **Gemini** for voice input. My deployment tools include Docker, AWS EC2, Render, and EAS Build.
-
-<a name="nemo"></a>
-
-<img src="./step-3.svg" width="100%" alt="3 of 5 · Building Nemo AI" />
-
-### Nemo AI · Personal finance companion
-
-**[Download Nemo AI for Android (APK)](https://drive.google.com/file/d/1TsP1DiyBuY6a52mHIiwo_3BUbYvgaBvw/view?usp=sharing)** · Google Drive
-
-I built Nemo AI to make tracking expenses easier on a phone. Users can speak during onboarding, import a PDF bank statement, or enter transactions by hand. They can then set budgets, track savings goals, and estimate how a purchase would affect their finances.
-
-- **Voice onboarding** — Gemini transcribes audio and extracts financial details into fields the user can edit.
-- **Statement review** — Users check transactions from supported text-based PDFs before adding them to their ledger.
-- **Shared calculations** — The mobile app and API share TypeScript schemas and financial logic. Tests cover calculations, imports, and API behavior.
-
-**Built with** React Native, Expo, TypeScript, Express, MongoDB, Supabase Auth, and Gemini.  
-**Delivery** · Android preview via EAS Build · API hosted on Render · Private source code
-
-<a name="projects"></a>
-
-<img src="./step-4.svg" width="100%" alt="4 of 5 · More projects" />
+[**Download Nemo AI for Android (APK)**](https://drive.google.com/file/d/1TsP1DiyBuY6a52mHIiwo_3BUbYvgaBvw/view?usp=sharing) · Private source code
 
 | Project | What I built |
 | --- | --- |
-| [Career Platform](https://github.com/sunny8240/career-platform) | A Next.js workspace for resumes, career chats, and paid coaching. A FastAPI service scores job matches using TF-IDF and cosine similarity. |
-| [TravelBharat 2.0](https://github.com/sunny8240/travelbharat-2.0) | Destination search, reviews, and booking management with separate customer and admin roles. Configured Docker Compose and Nginx for AWS EC2. |
-| [Resume Analysis](https://github.com/sunny8240/resume-analysis) | A PDF review app with analysis history and access controls for candidates, reviewers, and administrators. |
-| [React Native Weather](https://github.com/sunny8240/weather-app) | Location and city forecasts with Open-Meteo, including permission handling, offline states, and retries. |
-| [CREST](https://github.com/sunny8240/CREST) | A cybersecurity community site for events, registration, and learning resources. |
-| [Developer Portfolio](https://github.com/sunny8240/sunny-portfolio) | My responsive [portfolio site](https://www.sunnysharma.dev) with project details and work experience. |
+| [Career Platform](https://github.com/sunny8240/career-platform) | A Next.js resume editor with autosave, a Python service for matching resumes to job descriptions, and paid coaching appointments. |
+| [TravelBharat 2.0](https://github.com/sunny8240/travelbharat-2.0) | A travel booking app with destination search, customer reviews, and an admin dashboard for managing bookings. |
+| [Resume Analysis](https://github.com/sunny8240/resume-analysis) | A React dashboard backed by an Express API that analyzes PDF resumes. |
+| [React Native Weather](https://github.com/sunny8240/weather-app) | Location and city forecasts with hourly and seven-day views, offline messages, and retry controls. |
 
-<a name="next"></a>
+[CREST cybersecurity club website](https://github.com/sunny8240/CREST) · [Portfolio source code](https://github.com/sunny8240/sunny-portfolio)
 
-<img src="./step-5.svg" width="100%" alt="5 of 5 · What’s next" />
+## Technical skills
 
-- **[Data structures and algorithms (DSA)](https://leetcode.com/u/sunny8240/)** — I solve problems in TypeScript using hash maps, stacks, two pointers, and sliding windows, then compare time and space complexity.
-- **System design** — My focus is high-level and low-level design, including API boundaries, database schemas, caching, and failure handling.
+<img src="./technologies.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python, C. Web and mobile: React, Next.js, Expo, Tailwind CSS, Vite. Backend and data: Node.js, Express, FastAPI, MongoDB, Redis, Supabase. Integrations: Razorpay, Stripe, Gemini, scikit-learn, Cloudinary. Deployment: AWS EC2, Docker, Nginx, Render, Vercel." />
 
-[↑ Back to the top](#profile-top) · [Portfolio](https://www.sunnysharma.dev) · [LinkedIn](https://www.linkedin.com/in/sunny-sharma-4b75a6325/)
+I practice **data structures and algorithms (DSA)** by comparing different solutions for correctness, time complexity, and memory use. I also study **system design**, including high-level and low-level design.
 
+## Experience
+
+**Darshan Productions · MERN & React Native Developer Intern**  
+September 2026 – 11 December 2026
+
+I worked on DriveOnyx, a vehicle rental platform. I built React Native screens for renters and vehicle owners and connected the booking flows to Express APIs.
+
+**Unified Mentor Pvt. Ltd. · Full Stack Web Development Intern**  
+15 January – 15 April 2026
+
+## Education and background
+
+**B.Sc. in Computer Science (Cyber Security)** · Final year  
+Pimpri Chinchwad University, Pune · 2024 – Present  
+**Hometown** · Lonavala, Maharashtra, India
+
+---
+
+[Discuss a project or role on LinkedIn](https://www.linkedin.com/in/sunny-sharma-4b75a6325/) · [Back to top ↑](#profile-top)
