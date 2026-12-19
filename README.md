@@ -1,3 +1,5 @@
+<a name="profile-top"></a>
+
 <img src="./profile.svg" width="100%" alt="Sunny Sharma — Software Engineer working across web, mobile and backend systems" />
 
 <p align="center">
@@ -6,9 +8,34 @@
   <a href="https://leetcode.com/u/sunny8240/"><b>LeetCode</b></a>
 </p>
 
-I'm **Sunny**, a final-year computer science student in Lonavala, Pune, India. During my internship at **Darshan Productions**, I built React Native screens for DriveOnyx, connected them to Express APIs, and developed separate booking flows for renters and vehicle owners.
+I'm **Sunny**, a final-year computer science student in Lonavala, Pune, India. I build web and mobile apps, from the first screen to the APIs behind it.
 
-## Featured project
+[My first steps](#start) · [Skills](#tools) · [Nemo AI](#nemo) · [Projects](#projects) · [What’s next](#next)
+
+<a name="start"></a>
+
+<img src="./step-1.svg" width="100%" alt="1 of 5 · My first steps" />
+
+**2024 – Present · Pimpri Chinchwad University, Pune**  
+I’m studying for a B.Sc. in Computer Science (Cyber Security).
+
+**January – April 2026 · Unified Mentor Pvt. Ltd.**  
+As a Full Stack Web Development Intern, I worked on both the frontend and backend of web applications.
+
+**September 2026 – 11 December 2026 · Darshan Productions**  
+As a MERN & React Native Developer Intern, I built React Native screens for DriveOnyx, connected them to Express APIs, and developed separate booking flows for renters and vehicle owners.
+
+<a name="tools"></a>
+
+<img src="./step-2.svg" width="100%" alt="2 of 5 · My toolkit" />
+
+<img width="100%" src="./skills.svg" alt="Languages — TypeScript · JavaScript · Python · C. Web &amp; mobile — React · Next.js · React Native · Expo · Tailwind CSS · Vite. Backend &amp; data — Node.js · Express · FastAPI · MongoDB · Redis · Supabase. Payment gateways — Razorpay · Stripe · Checkout flows · Webhooks. AI &amp; integrations — Gemini · scikit-learn · TF-IDF · Cloudinary. Cloud &amp; deployment — AWS EC2 · Docker · Nginx · Render · Vercel · EAS Build" />
+
+I use **React Native and Expo** for mobile apps, **Razorpay and Stripe** for payments, and **Gemini** for voice input. My deployment tools include Docker, AWS EC2, Render, and EAS Build.
+
+<a name="nemo"></a>
+
+<img src="./step-3.svg" width="100%" alt="3 of 5 · Building Nemo AI" />
 
 ### Nemo AI · Personal finance companion
 
@@ -23,7 +50,9 @@ I built Nemo AI to make tracking expenses easier on a phone. Users can speak dur
 **Built with** React Native, Expo, TypeScript, Express, MongoDB, Supabase Auth, and Gemini.  
 **Delivery** · Android preview via EAS Build · API hosted on Render · Private source code
 
-## Public projects
+<a name="projects"></a>
+
+<img src="./step-4.svg" width="100%" alt="4 of 5 · More projects" />
 
 | Project | What I built |
 | --- | --- |
@@ -34,17 +63,12 @@ I built Nemo AI to make tracking expenses easier on a phone. Users can speak dur
 | [CREST](https://github.com/sunny8240/CREST) | A cybersecurity community site for events, registration, and learning resources. |
 | [Developer Portfolio](https://github.com/sunny8240/sunny-portfolio) | My responsive [portfolio site](https://www.sunnysharma.dev) with project details and work experience. |
 
-## Technical skills
+<a name="next"></a>
 
-<img width="100%" src="./skills.svg" alt="Languages — TypeScript · JavaScript · Python · C. Web &amp; mobile — React · Next.js · React Native · Expo · Tailwind CSS · Vite. Backend &amp; data — Node.js · Express · FastAPI · MongoDB · Redis · Supabase. Payment gateways — Razorpay · Stripe · Checkout flows · Webhooks. AI &amp; integrations — Gemini · scikit-learn · TF-IDF · Cloudinary. Cloud &amp; deployment — AWS EC2 · Docker · Nginx · Render · Vercel · EAS Build" />
-
-### What I’m practicing
+<img src="./step-5.svg" width="100%" alt="5 of 5 · What’s next" />
 
 - **[Data structures and algorithms (DSA)](https://leetcode.com/u/sunny8240/)** — I solve problems in TypeScript using hash maps, stacks, two pointers, and sliding windows, then compare time and space complexity.
 - **System design** — My focus is high-level and low-level design, including API boundaries, database schemas, caching, and failure handling.
 
-## Experience and education
+[↑ Back to the top](#profile-top) · [Portfolio](https://www.sunnysharma.dev) · [LinkedIn](https://www.linkedin.com/in/sunny-sharma-4b75a6325/)
 
-- **Darshan Productions** · MERN & React Native Developer Intern · September 2026 – 11 December 2026
-- **Unified Mentor Pvt. Ltd.** · Full Stack Web Development Intern · January – April 2026
-- **Pimpri Chinchwad University, Pune** · B.Sc. Computer Science (Cyber Security) · 2024 – Present

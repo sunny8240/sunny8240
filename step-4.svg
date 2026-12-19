@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="86" viewBox="0 0 900 86">
+<title>4 of 5 · More projects</title>
+<style>
+@keyframes pulse{0%,100%{opacity:.28}50%{opacity:.85}}
+@keyframes go{to{stroke-dashoffset:-98}}
+@media (prefers-reduced-motion:no-preference){.pulse{animation:pulse 3s ease-in-out infinite}.go{animation:go 3s linear infinite}}
+</style>
+<rect width="900" height="86" rx="16" fill="#101e34"/>
+<text x="26" y="54" font-family="monospace" font-size="30" fill="#68efd2">04</text>
+<text x="92" y="54" font-family="DejaVu Sans,sans-serif" font-size="32" font-weight="bold" fill="#f5f8ff">More projects</text>
+<path d="M462 43H854" stroke="#3a526d" stroke-width="3"/>
+<path d="M462 43h294" stroke="#5fe3cb" stroke-width="3"/>
+<path class="go" d="M462 43H854" stroke="#a1eaff" stroke-width="3" stroke-dasharray="14 84"/>
+<circle cx="462" cy="43" r="7" fill="#62f2ce"/><circle cx="560" cy="43" r="7" fill="#62f2ce"/><circle cx="658" cy="43" r="7" fill="#62f2ce"/><circle cx="756" cy="43" r="7" fill="#62f2ce"/><circle cx="854" cy="43" r="7" fill="#627c9a"/>
+<circle class="pulse" cx="756" cy="43" r="15" fill="none" stroke="#62f2ce" stroke-width="3"/>
+</svg>
