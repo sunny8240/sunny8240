@@ -29,7 +29,7 @@ As a MERN & React Native Developer Intern, I built React Native screens for Driv
 
 <img src="./step-2.svg" width="100%" alt="2 of 5 · My toolkit" />
 
-<img width="100%" src="./skills.svg" alt="Languages — TypeScript · JavaScript · Python · C. Web &amp; mobile — React · Next.js · React Native · Expo · Tailwind CSS · Vite. Backend &amp; data — Node.js · Express · FastAPI · MongoDB · Redis · Supabase. Payment gateways — Razorpay · Stripe · Checkout flows · Webhooks. AI &amp; integrations — Gemini · scikit-learn · TF-IDF · Cloudinary. Cloud &amp; deployment — AWS EC2 · Docker · Nginx · Render · Vercel · EAS Build" />
+<img width="100%" src="./skills.svg?v=9878385" alt="Languages — TypeScript · JavaScript · Python · C. Web &amp; mobile — React · Next.js · React Native · Expo · Tailwind CSS · Vite. Backend &amp; data — Node.js · Express · FastAPI · MongoDB · Redis · Supabase. Payment gateways — Razorpay · Stripe · Checkout flows · Webhooks. AI &amp; integrations — Gemini · scikit-learn · TF-IDF · Cloudinary. Cloud &amp; deployment — AWS EC2 · Docker · Nginx · Render · Vercel · EAS Build" />
 
 I use **React Native and Expo** for mobile apps, **Razorpay and Stripe** for payments, and **Gemini** for voice input. My deployment tools include Docker, AWS EC2, Render, and EAS Build.
 
