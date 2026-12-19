@@ -4,9 +4,11 @@
 
 # Software Engineer & Full Stack Developer
 
-I'm **Sunny Sharma**, a final-year computer science student building web and mobile apps with **TypeScript, React, React Native, and Node.js**.
+I'm **Sunny Sharma**, a final-year B.Sc. Computer Science student specializing in Cyber Security at **Pimpri Chinchwad University, Pune**. My hometown is Lonavala, Maharashtra.
 
-I built **Nemo AI** to help people enter financial details by voice and review bank transactions. My full-stack projects also include a travel booking platform and a resume editor that compares resumes with job descriptions.
+I enjoy working across the stack. When I build a feature, I think about what someone sees on their phone, what the API should allow, and how the database should store their information. My cybersecurity studies shape how I think about permissions and data privacy.
+
+Across my internships and personal projects, I’ve worked with **React, React Native, TypeScript, and Node.js**. I’m looking for **software engineering and full-stack developer roles**, and I also take on web and mobile app projects.
 
 [**Portfolio**](https://www.sunnysharma.dev) · [**Contact me on LinkedIn**](https://www.linkedin.com/in/sunny-sharma-4b75a6325/) · [HackerRank](https://www.hackerrank.com/profile/sunny0x) · [LeetCode](https://leetcode.com/u/sunny8240/)
 
@@ -51,11 +53,10 @@ I worked on DriveOnyx, a vehicle rental platform. I built React Native screens f
 **Unified Mentor Pvt. Ltd. · Full Stack Web Development Intern**  
 15 January – 15 April 2026
 
-## Education and background
+## Education
 
-**B.Sc. in Computer Science (Cyber Security)** · Final year  
-Pimpri Chinchwad University, Pune · 2024 – Present  
-**Hometown** · Lonavala, Maharashtra, India
+**Pimpri Chinchwad University, Pune** · 2024 – Present  
+B.Sc. in Computer Science (Cyber Security)
 
 ---
 
